@@ -23,6 +23,8 @@ Une machine VPS qui tourne sur Ubuntu, configurée entièrement à la main.
 ### Inconvénients
 * Travail manuel
 * Le développeur est garant du savoir de déploiement (bus effect)
+* Stateful: l'état de la machine détermine le mode de fonctionnement
+* Le déploiement automatique nécessite un service dédié qui tourne sur la machine et qui accepte des appels pour redéploiement
 
 # Paas : Clever Cloud
 
