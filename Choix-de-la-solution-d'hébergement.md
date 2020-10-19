@@ -62,6 +62,7 @@ Chez Clever Cloud, on peut également déployer des conteneurs Docker.
 
 ### Inconvénients
 * Lock-in sur les services de bases de données
+* Choix limité de bases de données / services managées
 * Lock-in sur les recettes de déploiement (sauf si usage de Docker)
 
 ## Conclusions
